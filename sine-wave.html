@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Sine Wave - Mao Yuhan</title>
+    <link rel="stylesheet" href="styles.css?v=20260809-final14">
+</head>
+<body class="sine-wave-page">
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <a class="nav-left-link" href="index.html">
+                    <img class="logo-icon" src="bird.png" alt="Bird logo">
+                    <span class="logo-text">Mao Yuhan</span>
+                </a>
+            </div>
+            <div class="nav-right">
+                <button class="nav-link lang-switch" data-i18n="nav.langSwitch">中文</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main sine-wave-main">
+        <div class="sine-top-return">
+            <a class="back-home-btn" href="ux-work.html" data-i18n="sineWavePage.backToPortfolio">Back Portfolio</a>
+            <img class="sine-top-logo" src="sinewave-top-logo.png?v=20260726e" alt="Sine Wave logo">
+        </div>
+
+        <section class="sine-hero">
+            <div class="sine-hero-media">
+                <figure class="sine-device sine-device-desktop">
+                    <img
+                        src="sinewave-hero-desktop.png"
+                        alt="Sinespace desktop concept"
+                    >
+                </figure>
+                <figure class="sine-device sine-device-mobile">
+                    <img
+                        src="sinewave-hero-mobile.png"
+                        alt="Sinespace multi-device concept"
+                    >
+                </figure>
+            </div>
+
+            <div class="sine-hero-copy">
+                <p class="sine-kicker" data-i18n="sineWavePage.kicker">UI/UX Case Study</p>
+                <h1 class="sine-page-title" data-i18n="sineWavePage.title">From Screen to Experience: Building a scenario-first immersive design system for Sinewave</h1>
+                <p class="sine-role" data-i18n="sineWavePage.role">Lead UX designer, responsible for the PC redesign and the app experience from 0 to 1.</p>
+                <p class="sine-intro" data-i18n="sineWavePage.intro.0">Sinespace by Sine Wave is a cross-platform virtual social world that supports VR and PC. Users can create content, trade virtual goods, and socialize with others through avatars.</p>
+                <p class="sine-intro" data-i18n="sineWavePage.intro.1">To strengthen the brand's immersive identity, I rebuilt the information architecture, simplified critical flows, and unified the interaction language to connect the desktop and app experience into one cohesive product system.</p>
+            </div>
+        </section>
+
+        <div class="sine-meta-row">
+            <span class="sine-meta-label" data-i18n="sineWavePage.metaLeft">UI/UX</span>
+            <span class="sine-meta-label" data-i18n="sineWavePage.metaRight">YUHAN MAO</span>
+        </div>
+
+        <section class="sine-section">
+            <div class="sine-section-copy">
+                <h2 class="sine-section-title" data-i18n="sineWavePage.goalsTitle">Design Goals</h2>
+                <p class="sine-section-intro" data-i18n="sineWavePage.goalsIntro">This project rebuilt the information structure, simplified the core flow, and established a unified design language to create an immersive and efficient cross-platform experience.</p>
+                <ul class="sine-bullet-list">
+                    <li data-i18n="sineWavePage.goals.0">Consistency: establish one coherent interaction language across desktop and mobile.</li>
+                    <li data-i18n="sineWavePage.goals.1">Scenario-driven structure: organize content and functions around use cases rather than product parameters.</li>
+                    <li data-i18n="sineWavePage.goals.2">Brand expression: convey Sinewave's immersive and premium tone through a clean professional interface.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="sine-section sine-problem-section">
+            <div class="sine-section-copy">
+                <h2 class="sine-section-title" data-i18n="sineWavePage.problemTitle">Problem Analysis</h2>
+            </div>
+
+            <div class="sine-problem-stage">
+                <svg class="sine-problem-arrows" viewBox="0 0 1200 960" aria-hidden="true">
+                    <defs>
+                        <marker id="sine-arrowhead" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+                            <path d="M1,1 L10,6 L1,11" fill="none" stroke="#26345f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </marker>
+                    </defs>
+                    <path d="M500 560 C430 510, 345 438, 254 315" />
+                    <path d="M620 342 C720 262, 842 200, 972 172" />
+                    <path d="M804 546 C890 526, 985 488, 1070 420" />
+                </svg>
+
+                <article class="sine-issue-card sine-issue-left">
+                    <div class="sine-issue-tag" data-i18n="sineWavePage.problems.0.tag">Outfit flow is cumbersome</div>
+                    <h3 class="sine-issue-title" data-i18n="sineWavePage.problems.0.title">The task path was too long and caused user drop-off.</h3>
+                    <p class="sine-issue-text" data-i18n="sineWavePage.problems.0.text">A single avatar edit required jumping across multiple tabs and hidden steps, making first-time setup and outfit customization costly to learn.</p>
+                </article>
+
+                <article class="sine-issue-card sine-issue-top">
+                    <div class="sine-issue-tag" data-i18n="sineWavePage.problems.1.tag">Left-right work zones are fragmented</div>
+                    <h3 class="sine-issue-title" data-i18n="sineWavePage.problems.1.title">Information architecture confusion reduced exploration efficiency.</h3>
+                    <p class="sine-issue-text" data-i18n="sineWavePage.problems.1.text">Core work areas such as editing and shopping were split across both sides of the interface, so users had to repeatedly scan the screen and switch focus.</p>
+                </article>
+
+                <article class="sine-issue-card sine-issue-right">
+                    <div class="sine-issue-tag" data-i18n="sineWavePage.problems.2.tag">Some item buttons are duplicated</div>
+                    <h3 class="sine-issue-title" data-i18n="sineWavePage.problems.2.title">Inconsistent controls weakened the product's professional feel.</h3>
+                    <p class="sine-issue-text" data-i18n="sineWavePage.problems.2.text">Buttons, icons, and panel treatments lacked visual consistency, which increased uncertainty and interrupted the immersive feeling of the product.</p>
+                </article>
+
+                <figure class="sine-problem-figure">
+                    <img
+                        src="sinewave-problem-analysis.png"
+                        alt="Original interface analysis"
+                    >
+                    <figcaption class="sine-figure-caption" data-i18n="sineWavePage.problemCaption">Original interface</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="sine-section">
+            <div class="sine-section-copy">
+                <h2 class="sine-section-title" data-i18n="sineWavePage.researchTitle">User Research And Insight</h2>
+                <p class="sine-section-intro" data-i18n="sineWavePage.researchIntro">Through large-scale audience segmentation, I identified three core creator profiles with the highest strategic value and used them to define the redesign priorities.</p>
+            </div>
+
+            <div class="sine-persona-grid">
+                <article class="sine-persona-card">
+                    <img class="sine-persona-illustration" src="sinewave-persona-1.png?v=20260726f" alt="Social creator persona">
+                    <div class="sine-persona-copy">
+                        <div class="sine-persona-meta">
+                            <h3 class="sine-persona-title" data-i18n="sineWavePage.personas.0.name">Social Creators | High-value core users</h3>
+                            <p class="sine-persona-stat" data-i18n="sineWavePage.personas.0.stat">29.7M users</p>
+                        </div>
+                        <div class="sine-persona-highlight" data-i18n="sineWavePage.personas.0.highlight">Mature users aged 25-44 who care deeply about creation and trade, and rely on online interaction as a primary social activity.</div>
+                        <p class="sine-persona-need" data-i18n="sineWavePage.personas.0.need">Core need: support the full loop of creating, showcasing, and monetizing identity-driven virtual goods.</p>
+                    </div>
+                </article>
+
+                <article class="sine-persona-card">
+                    <img class="sine-persona-illustration" src="sinewave-persona-2.png?v=20260726f" alt="Product ecosystem builders persona">
+                    <div class="sine-persona-copy">
+                        <div class="sine-persona-meta">
+                            <h3 class="sine-persona-title" data-i18n="sineWavePage.personas.1.name">Product Ecosystem Builders</h3>
+                            <p class="sine-persona-stat" data-i18n="sineWavePage.personas.1.stat">22.79M users</p>
+                        </div>
+                        <div class="sine-persona-highlight" data-i18n="sineWavePage.personas.1.highlight">Mid-core players with entrepreneurial drive, strong social adaptability, and a broad interest in tools, accessories, weapons, and outfits.</div>
+                        <p class="sine-persona-need" data-i18n="sineWavePage.personas.1.need">Core need: a platform that supports complex UGC workflows and efficient transactions for diverse virtual goods.</p>
+                    </div>
+                </article>
+
+                <article class="sine-persona-card">
+                    <img class="sine-persona-illustration" src="sinewave-persona-3.png?v=20260726f" alt="Stylish social singles persona">
+                    <div class="sine-persona-copy">
+                        <div class="sine-persona-meta">
+                            <h3 class="sine-persona-title" data-i18n="sineWavePage.personas.2.name">Stylish Social Singles</h3>
+                            <p class="sine-persona-stat" data-i18n="sineWavePage.personas.2.stat">30.29M users</p>
+                        </div>
+                        <div class="sine-persona-highlight" data-i18n="sineWavePage.personas.2.highlight">The youngest group, active in online social interaction, highly sensitive to visual style, and especially interested in identity expression through avatars.</div>
+                        <p class="sine-persona-need" data-i18n="sineWavePage.personas.2.need">Core need: present personal style through silhouettes, accessories, and spatial identity to strengthen social recognition.</p>
+                    </div>
+                </article>
+
+                <article class="sine-summary-card">
+                    <h3 class="sine-summary-title" data-i18n="sineWavePage.summaryTitle">Summary</h3>
+                    <p class="sine-summary-text" data-i18n="sineWavePage.summaryText">The research confirmed that creator-led segments account for a smaller share of users but a much larger share of potential value. The redesign therefore prioritizes creation, trade, and rich self-expression while keeping the interface approachable for younger social users.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="sine-section sine-strategy-section">
+            <div class="sine-strategy-grid">
+                <div class="sine-strategy-main">
+                    <div class="sine-section-copy">
+                        <h2 class="sine-section-title" data-i18n="sineWavePage.strategyTitle">Design Strategy</h2>
+                        <p class="sine-section-intro" data-i18n="sineWavePage.strategyIntro">I restructured the avatar editing experience around three clear usage scenarios to make exploration faster, customization deeper, and the creator workflow more focused.</p>
+                        <ol class="sine-number-list">
+                            <li data-i18n="sineWavePage.strategySteps.0">Quick switch mode for stylish social users and general users.</li>
+                            <li data-i18n="sineWavePage.strategySteps.1">Advanced customization mode for social creators and game creators.</li>
+                            <li data-i18n="sineWavePage.strategySteps.2">Professional workbench mode for core creators.</li>
+                        </ol>
+                    </div>
+
+                    <figure class="sine-strategy-figure">
+                        <img
+                            src="sinewave-strategy-body-details.png?v=20260726g"
+                            alt="Design strategy interface"
+                        >
+                    </figure>
+                </div>
+
+                <div class="sine-plan-stack">
+                    <h2 class="sine-section-title" data-i18n="sineWavePage.planTitle">Solution Plan</h2>
+
+                    <article class="sine-plan-card">
+                        <div class="sine-plan-pill">
+                            <span data-i18n="sineWavePage.plans.0.label">Plan 1</span>
+                            <span data-i18n="sineWavePage.plans.0.title">Fixed Functional Editing Zone</span>
+                        </div>
+                        <p class="sine-plan-text" data-i18n="sineWavePage.plans.0.text">By anchoring the key editing workspace, the design removes left-right confusion, lowers cognitive load, and helps users focus on creation.</p>
+                    </article>
+
+                    <article class="sine-plan-card">
+                        <div class="sine-plan-pill">
+                            <span data-i18n="sineWavePage.plans.1.label">Plan 2</span>
+                            <span data-i18n="sineWavePage.plans.1.title">Dual-mode Editing For Different Depths</span>
+                        </div>
+                        <p class="sine-plan-text" data-i18n="sineWavePage.plans.1.text">A simplified mode supports fast changes for social display, while an advanced mode preserves fine controls for creators with professional needs.</p>
+                    </article>
+
+                    <article class="sine-plan-card">
+                        <div class="sine-plan-pill">
+                            <span data-i18n="sineWavePage.plans.2.label">Plan 3</span>
+                            <span data-i18n="sineWavePage.plans.2.title">Integrated Workflow With Better Immersion</span>
+                        </div>
+                        <p class="sine-plan-text" data-i18n="sineWavePage.plans.2.text">The end-to-end flow connects identity setup, styling, and trading so users stay immersed instead of feeling like they are moving between disconnected tools.</p>
+                    </article>
+
+                    <article class="sine-plan-card">
+                        <div class="sine-plan-pill">
+                            <span data-i18n="sineWavePage.plans.3.label">Plan 4</span>
+                            <span data-i18n="sineWavePage.plans.3.title">Expand Creative Dimensions And Empower The Creator Ecosystem</span>
+                        </div>
+                        <p class="sine-plan-text" data-i18n="sineWavePage.plans.3.text">New advanced features such as avatar face sculpting, makeup changes, and body proportion editing establish a complete professional avatar creation scenario. This directly serves the core need for high-freedom creation from social creators and game creators, and lays the groundwork for the virtual goods economy.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="sine-section">
+            <div class="sine-section-copy">
+                <h2 class="sine-section-title" data-i18n="sineWavePage.outputTitle">Project Phases</h2>
+            </div>
+
+            <div class="sine-phase-board">
+                <article class="sine-phase-column sine-phase-column-ux">
+                    <h3 class="sine-phase-title" data-i18n="sineWavePage.phaseStages.0.title">Pre-design Research</h3>
+                    <div class="sine-phase-track">
+                        <span class="sine-phase-task sine-phase-row-1 sine-phase-wide" data-i18n="sineWavePage.phaseStages.0.tasks.0">Page analysis</span>
+                        <span class="sine-phase-task sine-phase-row-2 sine-phase-mid" data-i18n="sineWavePage.phaseStages.0.tasks.1">Competitor analysis</span>
+                    </div>
+                </article>
+
+                <article class="sine-phase-column">
+                    <h3 class="sine-phase-title" data-i18n="sineWavePage.phaseStages.1.title">User Experience</h3>
+                    <div class="sine-phase-track">
+                        <span class="sine-phase-task sine-phase-row-1 sine-phase-mid" data-i18n="sineWavePage.phaseStages.1.tasks.0">User analysis</span>
+                        <span class="sine-phase-task sine-phase-row-2 sine-phase-narrow" data-i18n="sineWavePage.phaseStages.1.tasks.1">User personas</span>
+                        <span class="sine-phase-task sine-phase-row-3 sine-phase-wide" data-i18n="sineWavePage.phaseStages.1.tasks.2">Legacy interface pain points</span>
+                        <span class="sine-phase-task sine-phase-row-4 sine-phase-short" data-i18n="sineWavePage.phaseStages.1.tasks.3">User interviews</span>
+                        <span class="sine-phase-task sine-phase-row-5 sine-phase-mid" data-i18n="sineWavePage.phaseStages.1.tasks.4">User testing and behavior analysis</span>
+                    </div>
+                </article>
+
+                <article class="sine-phase-column">
+                    <h3 class="sine-phase-title" data-i18n="sineWavePage.phaseStages.2.title">Design Framework</h3>
+                    <div class="sine-phase-track">
+                        <span class="sine-phase-task sine-phase-row-1 sine-phase-wide" data-i18n="sineWavePage.phaseStages.2.tasks.0">Build the product information architecture</span>
+                        <span class="sine-phase-task sine-phase-row-2 sine-phase-mid" data-i18n="sineWavePage.phaseStages.2.tasks.1">Define the product's visual direction</span>
+                        <span class="sine-phase-task sine-phase-row-3 sine-phase-mid" data-i18n="sineWavePage.phaseStages.2.tasks.2">Build the design component library</span>
+                    </div>
+                </article>
+
+                <article class="sine-phase-column">
+                    <h3 class="sine-phase-title" data-i18n="sineWavePage.phaseStages.3.title">Design And Interaction Delivery</h3>
+                    <div class="sine-phase-track">
+                        <span class="sine-phase-task sine-phase-row-1 sine-phase-wide" data-i18n="sineWavePage.phaseStages.3.tasks.0">Produce high-fidelity designs</span>
+                        <span class="sine-phase-task sine-phase-row-2 sine-phase-mid" data-i18n="sineWavePage.phaseStages.3.tasks.1">Create interaction and transition details</span>
+                        <span class="sine-phase-task sine-phase-row-3 sine-phase-mid" data-i18n="sineWavePage.phaseStages.3.tasks.2">Developer handoff</span>
+                        <span class="sine-phase-task sine-phase-row-4 sine-phase-right" data-i18n="sineWavePage.phaseStages.3.tasks.3">Design QA</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="sine-section">
+            <div class="sine-section-copy">
+                <h2 class="sine-section-title" data-i18n="sineWavePage.architectureTitle">Information Architecture</h2>
+            </div>
+
+            <div class="sine-ia-board">
+                <img
+                    class="sine-ia-image"
+                    src="./sinewave-ia-diagram.png?v=20260726g"
+                    alt="Information architecture diagram"
+                >
+            </div>
+        </section>
+
+        <section class="sine-section">
+            <div class="sine-section-copy">
+                <h2 class="sine-section-title" data-i18n="sineWavePage.galleryTitle">Final Interface Showcase</h2>
+            </div>
+
+            <div class="sine-gallery-group">
+                <h3 class="sine-gallery-group-title" data-i18n="sineWavePage.galleryGroups.0">Desktop</h3>
+                <div class="sine-gallery-grid">
+                    <figure class="sine-gallery-card">
+                        <img
+                            src="sinewave-desktop-step1.png?v=20260726a"
+                            alt="Desktop interface overview"
+                        >
+                    </figure>
+                    <figure class="sine-gallery-card">
+                        <img
+                            src="sinewave-desktop-step2.png?v=20260726a"
+                            alt="Desktop editing interface"
+                        >
+                    </figure>
+                    <figure class="sine-gallery-card">
+                        <img
+                            src="sinewave-desktop-body-details-1.png?v=20260726a"
+                            alt="Desktop strategy interface"
+                        >
+                    </figure>
+                </div>
+            </div>
+
+            <div class="sine-gallery-group">
+                <h3 class="sine-gallery-group-title" data-i18n="sineWavePage.galleryGroups.1">Mobile</h3>
+                <div class="sine-gallery-grid">
+                    <figure class="sine-gallery-card">
+                        <img
+                            src="sinewave-mobile-main-option.png?v=20260726a"
+                            alt="Mobile interface overview"
+                        >
+                    </figure>
+                    <figure class="sine-gallery-card">
+                        <img
+                            src="sinewave-mobile-11-1.png?v=20260726a"
+                            alt="Mobile showcase cover"
+                        >
+                    </figure>
+                    <figure class="sine-gallery-card">
+                        <img
+                            src="sinewave-mobile-appearance.png?v=20260726a"
+                            alt="Mobile editing interface"
+                        >
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js?v=20260809n"></script>
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Citi Bank Processing Risk Management Procedure Tool Development - Mao Yuhan</title>
+    <link rel="stylesheet" href="styles.css?v=20260809-final14">
+</head>
+<body class="citi-page">
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <a class="nav-left-link" href="index.html">
+                    <img class="logo-icon" src="bird.png" alt="Bird logo">
+                    <span class="logo-text">Mao Yuhan</span>
+                </a>
+            </div>
+            <div class="nav-right">
+                <button class="nav-link lang-switch" type="button" data-i18n="nav.langSwitch">中文</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main citi-main">
+        <a class="back-home-btn" href="ux-work.html" data-i18n="sineWavePage.backToPortfolio">Back to Portfolio</a>
+        <article class="citi-editor">
+            <section class="citi-hero-section">
+                <figure class="citi-brand-logo-wrap">
+                    <img
+                        class="citi-brand-logo"
+                        src="citi-logo.png?v=20260731a"
+                        alt="Citi logo"
+                    >
+                </figure>
+                <h1 class="citi-hero-title" contenteditable="true" data-i18n="citiPage.hero.title">从数字到决策：花旗银行处理风险数据的可视化重构</h1>
+                <p class="citi-hero-meta" contenteditable="true" data-i18n="citiPage.hero.meta">企业级数据可视化 | 金融科技 | Dashboard设计</p>
+                <div class="citi-hero-summary-row">
+                    <div class="citi-editable-block citi-hero-summary" contenteditable="true" data-i18n="citiPage.hero.summary">针对花旗银行处理风险管理中核心的8大风险因素数据，我将原先冗长、专业的Excel报表，转化为一个直观、可交互的数据可视化看板。通过严谨的视觉编码与交互设计，帮助风险分析师快速洞察全局风险态势，并下钻探查数据细节，将数据解读时间缩短了约50%。<br><br><span class="citi-hero-note">（免责声明：本案例如下信息均已脱敏，所有数据均为模拟数据，仅展示设计方法与流程。）</span></div>
+                    <figure class="citi-hero-side-figure">
+                        <img
+                            class="citi-hero-side-image"
+                            src="citi-hero-side-image.png?v=20260731a"
+                            alt="Citi hero supporting visual"
+                        >
+                    </figure>
+                </div>
+            </section>
+
+            <section class="citi-section">
+                <div class="citi-challenge-frame">
+                    <h3 class="citi-challenge-frame-title" contenteditable="true" data-i18n="citiPage.challenge.title">核心挑战</h3>
+                    <div class="citi-challenge-grid">
+                        <article class="citi-challenge-card">
+                            <div class="citi-challenge-icon citi-challenge-icon-search" aria-hidden="true"></div>
+                            <h4 class="citi-challenge-card-title" contenteditable="true" data-i18n="citiPage.challenge.cards.0.title">监管黑洞</h4>
+                            <div class="citi-challenge-card-copy" contenteditable="true" data-i18n="citiPage.challenge.cards.0.body">全球处理风险监督委员会（GPOC）无法快速获取 MSPREs（最重要的处理风险暴露）的整体态势，决策缺乏数据支撑。</div>
+                        </article>
+                        <article class="citi-challenge-card">
+                            <div class="citi-challenge-icon citi-challenge-icon-user" aria-hidden="true"></div>
+                            <h4 class="citi-challenge-card-title" contenteditable="true" data-i18n="citiPage.challenge.cards.1.title">流程断裂</h4>
+                            <div class="citi-challenge-card-copy" contenteditable="true" data-i18n="citiPage.challenge.cards.1.body">风险豁免与让步的申请、审批与追踪流程依赖线下文档，无法与风险数据关联，形成管理闭环。</div>
+                        </article>
+                        <article class="citi-challenge-card">
+                            <div class="citi-challenge-icon citi-challenge-icon-bars" aria-hidden="true">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <h4 class="citi-challenge-card-title" contenteditable="true" data-i18n="citiPage.challenge.cards.2.title">协作低效</h4>
+                            <div class="citi-challenge-card-copy" contenteditable="true" data-i18n="citiPage.challenge.cards.2.body">一线业务（SORM）与风险管理团队（ORM-P）在 MSPRE 的识别与上报过程中缺乏统一的协作平台。</div>
+                        </article>
+                    </div>
+                </div>
+                <div class="citi-pain-showcase">
+                    <div class="citi-pain-showcase-visual">
+                        <h3 class="citi-pain-showcase-title" contenteditable="true">痛点展示</h3>
+                        <figure class="citi-pain-showcase-figure">
+                            <img
+                                class="citi-pain-showcase-image"
+                                src="citi-pain-showcase.png?v=20260801a"
+                                alt="Citi pain showcase"
+                            >
+                        </figure>
+                    </div>
+                    <div class="citi-pain-showcase-notes">
+                        <article class="citi-pain-showcase-note citi-pain-showcase-note-1">
+                            <h4 class="citi-pain-showcase-note-title" contenteditable="true">数据过载</h4>
+                            <p class="citi-pain-showcase-note-copy" contenteditable="true">50+字段，400+行，每周手动筛选</p>
+                        </article>
+                        <article class="citi-pain-showcase-note citi-pain-showcase-note-2">
+                            <h4 class="citi-pain-showcase-note-title" contenteditable="true">根因难寻</h4>
+                            <p class="citi-pain-showcase-note-copy" contenteditable="true">需跨多个sheet比对才能定位控制缺口</p>
+                        </article>
+                        <article class="citi-pain-showcase-note citi-pain-showcase-note-3">
+                            <h4 class="citi-pain-showcase-note-title" contenteditable="true">行动遗漏</h4>
+                            <p class="citi-pain-showcase-note-copy" contenteditable="true">整改计划散落在邮件和本地文件，逾期无提醒</p>
+                        </article>
+                        <article class="citi-pain-showcase-note citi-pain-showcase-note-4">
+                            <h4 class="citi-pain-showcase-note-title" contenteditable="true">角色混淆</h4>
+                            <p class="citi-pain-showcase-note-copy" contenteditable="true">多个用户角色（一线、独立风险、高管）共用同一视图，信息冗余</p>
+                        </article>
+                    </div>
+                </div>
+                <h2 class="citi-section-title" contenteditable="true" data-i18n="citiPage.pain.title">用户访谈/画像</h2>
+                <div class="citi-insight-layout citi-insight-layout-persona-only">
+                    <div class="citi-persona-list">
+                        <article class="citi-persona-card">
+                            <span class="citi-persona-avatar citi-persona-avatar-1" aria-hidden="true"></span>
+                            <div class="citi-persona-content">
+                                <h3 class="citi-persona-name" contenteditable="true" data-i18n="citiPage.personas.0.name">Alex - 风险分析师</h3>
+                                <div class="citi-editable-block citi-persona-quote" contenteditable="true" data-i18n="citiPage.personas.0.quote">现在我可以每周一早上打开仪表板，红色区块就是我最需要关注的地方，点击下去就知道问题在哪</div>
+                                <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.personas.0.details">职责：每周更新数据，运行控制评估<br>目标：一键生成“本周 Top 10 风险项”<br>痛点：Excel 公式易出错，筛选费时</div>
+                            </div>
+                        </article>
+                        <article class="citi-persona-card citi-persona-card-image-right">
+                            <span class="citi-persona-avatar citi-persona-avatar-2" aria-hidden="true"></span>
+                            <div class="citi-persona-content">
+                                <h3 class="citi-persona-name" contenteditable="true" data-i18n="citiPage.personas.1.name">Jamie - 流程负责人</h3>
+                                <div class="citi-editable-block citi-persona-quote" contenteditable="true" data-i18n="citiPage.personas.1.quote">再也不用在邮件里翻来翻去找谁负责哪个整改了，系统自动提醒我</div>
+                                <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.personas.1.details">职责：确保控制有效，整改风险<br>目标：收到逾期行动提醒，看到风险趋势<br>痛点：整改任务经常忘记跟进</div>
+                            </div>
+                        </article>
+                        <article class="citi-persona-card">
+                            <span class="citi-persona-avatar citi-persona-avatar-3" aria-hidden="true"></span>
+                            <div class="citi-persona-content">
+                                <h3 class="citi-persona-name" contenteditable="true" data-i18n="citiPage.personas.2.name">Taylor - 独立风险官</h3>
+                                <div class="citi-editable-block citi-persona-quote" contenteditable="true" data-i18n="citiPage.personas.2.quote">独立风险官很难追踪每个 MSPRE 是否完成了技术适配评估，表格无状态提醒。汇报时我要截图做 PPT，无法实时看整个组合的风险热度。</div>
+                                <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.personas.2.details">职责：向 GPOC 汇报整体风险画像<br>目标：生成风险热力图和聚合报告<br>痛点：手工汇总多个业务线数据</div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="citi-section citi-behavior-section">
+                <h2 class="citi-section-title" contenteditable="true" data-i18n="citiPage.behavior.title">用户行为分析</h2>
+                <div class="citi-editable-block citi-section-intro" contenteditable="true" data-i18n="citiPage.behavior.intro">三类用户都需要“快速识别高风险项”，但深度和视角不同。因此系统必须支持角色自适应视图和从宏观到微观的无缝下钻。</div>
+                <div class="citi-analysis-table">
+                    <div class="citi-analysis-cell citi-analysis-head" contenteditable="true" data-i18n="citiPage.behavior.table.headings.0">阶段</div>
+                    <div class="citi-analysis-cell citi-analysis-head" contenteditable="true" data-i18n="citiPage.behavior.table.headings.1">风险预警</div>
+                    <div class="citi-analysis-cell citi-analysis-head" contenteditable="true" data-i18n="citiPage.behavior.table.headings.2">寻找问题根源</div>
+                    <div class="citi-analysis-cell citi-analysis-head" contenteditable="true" data-i18n="citiPage.behavior.table.headings.3">制定整改方案</div>
+                    <div class="citi-analysis-cell citi-analysis-head" contenteditable="true" data-i18n="citiPage.behavior.table.headings.4">追踪执行</div>
+                    <div class="citi-analysis-cell citi-analysis-head" contenteditable="true" data-i18n="citiPage.behavior.table.headings.5">汇报关闭</div>
+
+                    <div class="citi-analysis-cell citi-analysis-side" contenteditable="true" data-i18n="citiPage.behavior.table.rows.0.label">用户行为</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.0.cells.0">收到月末报告，发现 MSPRE 指标变红</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.0.cells.1">查看控制评估、技术适配、事件记录</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.0.cells.2">与流程负责人开会确定行动</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.0.cells.3">每周检查进度，更新状态</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.0.cells.4">向 GPOC 汇报风险降低</div>
+
+                    <div class="citi-analysis-cell citi-analysis-side" contenteditable="true" data-i18n="citiPage.behavior.table.rows.1.label">旧系统痛点</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.1.cells.0">手动打开Excel，筛选该MSPRE所有记录</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.1.cells.1">分散在多个Sheet，并且无关联</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.1.cells.2">口头记录，容易遗漏</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.1.cells.3">单独用Excel跟踪</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.1.cells.4">制作PPT，单独分析信息费时费力</div>
+
+                    <div class="citi-analysis-cell citi-analysis-side" contenteditable="true" data-i18n="citiPage.behavior.table.rows.2.label">设计机会</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.2.cells.0">仪表盘自动高亮需要关注的信息，一键进入详情页面</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.2.cells.1">二级页面直接呈现数据可视化图表</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.2.cells.2">系统内创建任务，自动指派任务责任人和截止日期</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.2.cells.3">dashboard 自动显示即将逾期任务，自动提醒用户</div>
+                    <div class="citi-analysis-cell" contenteditable="true" data-i18n="citiPage.behavior.table.rows.2.cells.4">生成风险报告</div>
+                </div>
+            </section>
+
+            <section class="citi-section">
+                <h2 class="citi-section-title" contenteditable="true" data-i18n="citiPage.architecture.title">信息框架</h2>
+                <div class="citi-flowchart citi-flowchart-scaled">
+                    <div class="citi-flowchart-node citi-flowchart-root" contenteditable="true" data-i18n="citiPage.architecture.root">Processing Risk Dashboard</div>
+                    <div class="citi-flowchart-row citi-flowchart-row-main">
+                        <div class="citi-flowchart-node" contenteditable="true" data-i18n="citiPage.architecture.level1.0">全局仪表板（线状图，风险级，待办）</div>
+                        <div class="citi-flowchart-node" contenteditable="true" data-i18n="citiPage.architecture.level1.1">MSPRE列表（筛选/搜索）</div>
+                        <div class="citi-flowchart-node" contenteditable="true" data-i18n="citiPage.architecture.level1.2">MSPRE详情页（核心）</div>
+                        <div class="citi-flowchart-node" contenteditable="true" data-i18n="citiPage.architecture.level1.3">报告中心（预定义报告+导出PDF）</div>
+                    </div>
+                    <div class="citi-flowchart-row citi-flowchart-row-detail">
+                        <div class="citi-flowchart-node" contenteditable="true" data-i18n="citiPage.architecture.level2.0">风险与控制评估（雷达图+根因分析）</div>
+                        <div class="citi-flowchart-node" contenteditable="true" data-i18n="citiPage.architecture.level2.1">技术适配评分</div>
+                        <div class="citi-flowchart-node" contenteditable="true" data-i18n="citiPage.architecture.level2.2">整改行动跟踪（任务列表）</div>
+                        <div class="citi-flowchart-node" contenteditable="true" data-i18n="citiPage.architecture.level2.3">历史事件</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="citi-section citi-strategy-section">
+                <h2 class="citi-section-title" contenteditable="true" data-i18n="citiPage.strategy.title">设计策略</h2>
+                <div class="citi-strategy-grid">
+                    <article class="citi-strategy-card citi-strategy-card-scaled">
+                        <div class="citi-strategy-tag-row">
+                            <div class="citi-strategy-tag" contenteditable="true" data-i18n="citiPage.strategy.cards.0.tag">主页面Dashboard</div>
+                            <div class="citi-strategy-tag citi-strategy-tag-detail" contenteditable="true" data-i18n="citiPage.strategy.cards.1.tag">二级页面</div>
+                        </div>
+                        <div class="citi-strategy-notes citi-strategy-notes-top">
+                            <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.strategy.notes.0">用户切换：不同用户看到的数据范围和待办不同，避免信息过载</div>
+                            <div class="citi-editable-block citi-strategy-note-2" contenteditable="true" data-i18n="citiPage.strategy.notes.1">业务线详细信息</div>
+                            <div class="citi-editable-block citi-strategy-note-3" contenteditable="true" data-i18n="citiPage.strategy.notes.2">风险类别：色块颜色代表风险评分</div>
+                        </div>
+                        <figure class="citi-strategy-figure">
+                            <img
+                                class="citi-strategy-image"
+                                src="citi-strategy-main.png"
+                                alt="Citi strategy main page"
+                            >
+                        </figure>
+                        <div class="citi-strategy-notes citi-strategy-notes-bottom">
+                            <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.strategy.imageNotes.0">风险类别：高管一眼识别风险集中区域，点击色块下钻到对应的MSPRE列表。</div>
+                            <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.strategy.imageNotes.1">风险可视化：帮助追踪风险趋势，支持季度风险偏好报告</div>
+                        </div>
+                    </article>
+                    <h3 class="citi-subsection-title" contenteditable="true" data-i18n="citiPage.strategy.reference.title">用户旅程图</h3>
+                    <div class="citi-strategy-reference-board">
+                        <div class="citi-strategy-reference-header">
+                            <div class="citi-strategy-reference-stage" contenteditable="true" data-i18n="citiPage.strategy.reference.headers.stage">阶段</div>
+                            <div class="citi-strategy-reference-pill" contenteditable="true" data-i18n="citiPage.strategy.reference.headers.columns.0">风险预警</div>
+                            <div class="citi-strategy-reference-pill" contenteditable="true" data-i18n="citiPage.strategy.reference.headers.columns.1">寻找问题根源</div>
+                            <div class="citi-strategy-reference-pill" contenteditable="true" data-i18n="citiPage.strategy.reference.headers.columns.2">制定整改方案</div>
+                            <div class="citi-strategy-reference-pill" contenteditable="true" data-i18n="citiPage.strategy.reference.headers.columns.3">追踪执行</div>
+                            <div class="citi-strategy-reference-pill" contenteditable="true" data-i18n="citiPage.strategy.reference.headers.columns.4">汇报关闭</div>
+                        </div>
+                        <div class="citi-strategy-reference-row">
+                            <div class="citi-strategy-reference-label" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.0.label">用户行为</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.0.cells.0">收到月末风险报告邮件<br>打开Excel，筛选风险评分&gt;80的行<br>标记出高风险MASPRE</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.0.cells.1">对每个高风险MEPRE，分别打开“控制评估”“技术适配”“事件记录”三个Sheet<br>手动关联相关字段，找出问题点所在</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.0.cells.2">与流程负责人开会<br>会议讨论改进方案<br>会后准备Excel备注修改方案</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.0.cells.3">每周手动检查高风险任务改动状态<br>给逾期任务的负责人发邮件提醒</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.0.cells.4">从Excel中提取信息风险前后对比<br>将信息整理到PPT中，撰写文字说明<br>邮件发送项目总结给GPOC负责人</div>
+                        </div>
+                        <div class="citi-strategy-reference-row">
+                            <div class="citi-strategy-reference-label" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.1.label">用户触点与工具</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.1.cells.0">Outlook邮件<br>Excel（条件格式、筛选）</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.1.cells.1">Excel多sheet切换<br>手动对比风险信息</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.1.cells.2">Teams于负责人进行信息沟通<br>Zoom会议对接负责人风险信息<br>Excel备注记录</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.1.cells.3">邮件往来与负责人沟通项目进展<br>Jira（任务追踪系统）</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.1.cells.4">Excel<br>Power point<br>Outlook<br>Jira</div>
+                        </div>
+                        <div class="citi-strategy-reference-row citi-strategy-reference-row-curve">
+                            <div class="citi-strategy-reference-label" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.label">情绪曲线</div>
+                            <div class="citi-strategy-reference-curve">
+                                <svg class="citi-strategy-reference-curve-shape" viewBox="0 0 1200 180" preserveAspectRatio="none" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="citiStrategyReferenceArea" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#bed9ff"/>
+                                            <stop offset="100%" stop-color="#7b9cff"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <path d="M0 156 C90 96 175 72 270 84 C360 96 438 132 540 122 C620 114 688 84 778 70 C858 58 942 56 1036 48 C1098 42 1154 36 1200 44 L1200 180 L0 180 Z" fill="url(#citiStrategyReferenceArea)" opacity="0.95"></path>
+                                </svg>
+                                <div class="citi-strategy-reference-point citi-strategy-reference-point-1">
+                                    <div class="citi-strategy-reference-dot" aria-hidden="true"></div>
+                                    <div class="citi-strategy-reference-point-title" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.0.title">中性偏焦虑</div>
+                                    <div class="citi-strategy-reference-point-body" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.0.body">担心项目进度或疏忽</div>
+                                </div>
+                                <div class="citi-strategy-reference-point citi-strategy-reference-point-2">
+                                    <div class="citi-strategy-reference-dot" aria-hidden="true"></div>
+                                    <div class="citi-strategy-reference-point-title" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.1.title">低谷</div>
+                                    <div class="citi-strategy-reference-point-body" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.1.body">繁杂耗时且易错，<br>一个MSPRE耗时两小时</div>
+                                </div>
+                                <div class="citi-strategy-reference-point citi-strategy-reference-point-3">
+                                    <div class="citi-strategy-reference-dot" aria-hidden="true"></div>
+                                    <div class="citi-strategy-reference-point-title" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.2.title">回升</div>
+                                    <div class="citi-strategy-reference-point-body" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.2.body">达成共识，但记录分散</div>
+                                </div>
+                                <div class="citi-strategy-reference-point citi-strategy-reference-point-4">
+                                    <div class="citi-strategy-reference-dot" aria-hidden="true"></div>
+                                    <div class="citi-strategy-reference-point-title" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.3.title">波动</div>
+                                    <div class="citi-strategy-reference-point-body" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.3.body">逾期经常发生，<br>邮件提醒效率低</div>
+                                </div>
+                                <div class="citi-strategy-reference-point citi-strategy-reference-point-5">
+                                    <div class="citi-strategy-reference-dot" aria-hidden="true"></div>
+                                    <div class="citi-strategy-reference-point-title" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.4.title">高峰</div>
+                                    <div class="citi-strategy-reference-point-body" contenteditable="true" data-i18n="citiPage.strategy.reference.curve.points.4.body">任务完成，<br>但汇报过程繁琐</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="citi-strategy-reference-row">
+                            <div class="citi-strategy-reference-label" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.2.label">设计介入</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.2.cells.0">Dashboard自动显示高风险MSPRE变化，代替邮件筛选信息</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.2.cells.1">详情页使用数据可视化的形式显示数据信息分析，一键显示问题根本原因分布</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.2.cells.2">系统内创建整改任务，可直接指派任务负责人和任务截止日期</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.2.cells.3">Dashboard待办列表显示任务清单，方便用户查看工作任务</div>
+                            <div class="citi-strategy-reference-cell" contenteditable="true" data-i18n="citiPage.strategy.reference.rows.2.cells.4">一键生成数据风险报告，导出数据至PPT或生成PDF格式</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="citi-section">
+                <h2 class="citi-section-title" contenteditable="true" data-i18n="citiPage.results.title">项目成果</h2>
+                <div class="citi-results-grid">
+                    <div class="citi-result-card">
+                        <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.results.metrics.0.label">风险定位时间缩短，平均12天缩短至2天</div>
+                        <div class="citi-result-value" contenteditable="true" data-i18n="citiPage.results.metrics.0.value">83%</div>
+                    </div>
+                    <div class="citi-result-card">
+                        <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.results.metrics.1.label">整改行动逾期率降低</div>
+                        <div class="citi-result-value" contenteditable="true" data-i18n="citiPage.results.metrics.1.value">35%</div>
+                    </div>
+                    <div class="citi-result-card">
+                        <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.results.metrics.2.label">用户采纳率3个月内活跃使用率</div>
+                        <div class="citi-result-value" contenteditable="true" data-i18n="citiPage.results.metrics.2.value">92%</div>
+                    </div>
+                    <div class="citi-result-card">
+                        <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.results.metrics.3.label">汇报效率4小时 -> 15分钟，提升至原来的</div>
+                        <div class="citi-result-value" contenteditable="true" data-i18n="citiPage.results.metrics.3.value">16倍</div>
+                    </div>
+                </div>
+                <h3 class="citi-subsection-title" contenteditable="true" data-i18n="citiPage.results.feedbackTitle">用户反馈</h3>
+                <div class="citi-persona-list citi-results-feedback-list">
+                    <div class="citi-results-feedback-card">
+                    <article class="citi-persona-card citi-results-feedback-item">
+                        <span class="citi-persona-avatar citi-persona-avatar-1" aria-hidden="true"></span>
+                        <div class="citi-persona-content">
+                            <h3 class="citi-persona-name" contenteditable="true" data-i18n="citiPage.personas.0.name">Alex - 风险分析师</h3>
+                            <div class="citi-editable-block citi-persona-quote" contenteditable="true" data-i18n="citiPage.personas.0.quote">现在我可以每周一早上打开仪表板，红色区块就是我最需要关注的地方，点击下去就知道问题在哪</div>
+                        </div>
+                    </article>
+                    <article class="citi-persona-card citi-persona-card-image-right citi-results-feedback-item">
+                        <span class="citi-persona-avatar citi-persona-avatar-2" aria-hidden="true"></span>
+                        <div class="citi-persona-content">
+                            <h3 class="citi-persona-name" contenteditable="true" data-i18n="citiPage.personas.1.name">Jamie - 流程负责人</h3>
+                            <div class="citi-editable-block citi-persona-quote" contenteditable="true" data-i18n="citiPage.personas.1.quote">再也不用在邮件里翻来翻去找谁负责哪个整改了，系统自动提醒我</div>
+                        </div>
+                    </article>
+                    </div>
+                </div>
+                <h3 class="citi-subsection-title" contenteditable="true" data-i18n="citiPage.results.reflectionTitle">项目反思</h3>
+                <div class="citi-summary-grid">
+                    <article class="citi-summary-card">
+                        <h3 class="citi-card-title" contenteditable="true" data-i18n="citiPage.results.summaries.0.title">成效指标</h3>
+                        <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.results.summaries.0.body">风险定位、整改追踪、汇报效率和整体采纳率均获得显著提升。</div>
+                    </article>
+                    <article class="citi-summary-card">
+                        <h3 class="citi-card-title" contenteditable="true" data-i18n="citiPage.results.summaries.1.title">未来规划</h3>
+                        <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.results.summaries.1.body">继续强化任务闭环和报表自动化能力，减少跨系统手工处理。</div>
+                    </article>
+                    <article class="citi-summary-card">
+                        <h3 class="citi-card-title" contenteditable="true" data-i18n="citiPage.results.summaries.2.title">我的角色</h3>
+                        <div class="citi-editable-block" contenteditable="true" data-i18n="citiPage.results.summaries.2.body">企业级数据可视化与风控 Dashboard 设计，聚焦多角色协作与数据下钻体验。</div>
+                    </article>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <script src="script.js?v=20260809n"></script>
+</body>
+</html>
