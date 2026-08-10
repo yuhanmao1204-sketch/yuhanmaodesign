@@ -4952,3 +4952,13 @@ html[lang="en"] .sine-issue-top {
         gap: 24px;
     }
 }
+
+@media (max-width: 480px) {
+    body.home-page .work-item > .work-content {
+        order: 2 !important;
+    }
+
+    body.home-page .work-item > .work-image {
+        order: 1 !important;
+    }
+}
