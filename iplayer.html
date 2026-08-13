@@ -18,14 +18,20 @@
     <meta name="twitter:title" content="BBC iPlayer Youth Experience - Mao Yuhan">
     <meta name="twitter:description" content="UX case study: youth-centric video experience for BBC iPlayer.">
     <meta name="twitter:image" content="https://maoyuhanux.com/bird.png">
-    <link rel="stylesheet" href="styles.css?v=20260809-final16">
+    <style id="critical-css">
+*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#1a1a1a;background:#fff;-webkit-font-smoothing:antialiased;line-height:1.5}.header{position:sticky;top:0;z-index:50;background:#fff}.navbar{display:flex;align-items:center;justify-content:space-between;padding:20px 38px 10px}.nav-left-link{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none}.logo-icon{width:26px;height:26px;object-fit:contain;display:block}.logo-text{font-size:16px;font-weight:500;color:#1a1a1a}.nav-right .lang-switch{background:none;border:none;font-size:16px;cursor:pointer;color:#1a1a1a;padding:4px 8px}.main{padding:0 38px 80px}@media (max-width:900px){.navbar{padding:16px 24px 10px}.main{padding:0 24px 60px}}@media (max-width:480px){.navbar{padding:12px 16px 8px}.main{padding:0 16px 40px}}
+    </style>
+    <link rel="preload" as="style" href="styles.css?v=20260809-final17" onload="this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="styles.css?v=20260809-final17"></noscript>
+    <link rel="preload" as="image" href="bird.png" imagesrcset="bird.png 1x">
+    <link rel="preload" as="image" href="iplayer-logo-layer.png" imagesrcset="iplayer-logo-layer.png 1x">
 </head>
 <body class="iplayer-page">
     <header class="header">
         <nav class="navbar">
             <div class="nav-left">
                 <a class="nav-left-link" href="index.html">
-                    <img class="logo-icon" src="bird.png" alt="Bird logo">
+                    <img class="logo-icon" src="bird.png" alt="Bird logo" fetchpriority="high" decoding="async" width="26" height="26">
                     <span class="logo-text">Mao Yuhan</span>
                 </a>
             </div>
@@ -42,7 +48,7 @@
 
         <article class="iplayer-editor">
             <section class="iplayer-hero-section">
-                <img class="iplayer-logo-image" src="iplayer-logo-layer.png" alt="BBC iPlayer logo">
+                <img class="iplayer-logo-image" src="iplayer-logo-layer.png" alt="BBC iPlayer logo" fetchpriority="high" decoding="async">
                 <h1 class="iplayer-page-title" contenteditable="true" data-i18n="iplayerPage.pageTitle">为新一代观众重塑观看体验：为BBC iPlayer构建沉浸式参与式内容平台</h1>
                 <div class="iplayer-hero-grid">
                     <div class="iplayer-hero-copy">
@@ -93,6 +99,6 @@
         </article>
     </main>
 
-    <script src="script.js?v=20260809o"></script>
+    <script src="script.js?v=20260809p" defer></script>
 </body>
 </html>

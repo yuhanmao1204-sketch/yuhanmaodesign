@@ -18,14 +18,21 @@
     <meta name="twitter:title" content="Citi Bank Risk Management Tool - Mao Yuhan">
     <meta name="twitter:description" content="UX case study: processing risk management procedure tool development for Citi Bank.">
     <meta name="twitter:image" content="https://maoyuhanux.com/bird.png">
-    <link rel="stylesheet" href="styles.css?v=20260809-final16">
+    <style id="critical-css">
+*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0}body{font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#1a1a1a;background:#fff;-webkit-font-smoothing:antialiased;line-height:1.5}.header{position:sticky;top:0;z-index:50;background:#fff}.navbar{display:flex;align-items:center;justify-content:space-between;padding:20px 38px 10px}.nav-left-link{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none}.logo-icon{width:26px;height:26px;object-fit:contain;display:block}.logo-text{font-size:16px;font-weight:500;color:#1a1a1a}.nav-right .lang-switch{background:none;border:none;font-size:16px;cursor:pointer;color:#1a1a1a;padding:4px 8px}.main{padding:0 38px 80px}@media (max-width:900px){.navbar{padding:16px 24px 10px}.main{padding:0 24px 60px}}@media (max-width:480px){.navbar{padding:12px 16px 8px}.main{padding:0 16px 40px}}
+    </style>
+    <link rel="preload" as="style" href="styles.css?v=20260809-final17" onload="this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="styles.css?v=20260809-final17"></noscript>
+    <link rel="preload" as="image" href="bird.png" imagesrcset="bird.png 1x">
+    <link rel="preload" as="image" href="citi-logo.png?v=20260731a" imagesrcset="citi-logo.png?v=20260731a 1x">
+    <link rel="preload" as="image" href="citi-hero-side-image.png?v=20260731a" imagesrcset="citi-hero-side-image.png?v=20260731a 1x">
 </head>
 <body class="citi-page">
     <header class="header">
         <nav class="navbar">
             <div class="nav-left">
                 <a class="nav-left-link" href="index.html">
-                    <img class="logo-icon" src="bird.png" alt="Bird logo">
+                    <img class="logo-icon" src="bird.png" alt="Bird logo" fetchpriority="high" decoding="async" width="26" height="26">
                     <span class="logo-text">Mao Yuhan</span>
                 </a>
             </div>
@@ -44,6 +51,8 @@
                         class="citi-brand-logo"
                         src="citi-logo.png?v=20260731a"
                         alt="Citi logo"
+                        fetchpriority="high"
+                        decoding="async"
                     >
                 </figure>
                 <h1 class="citi-hero-title" contenteditable="true" data-i18n="citiPage.hero.title">从数字到决策：花旗银行处理风险数据的可视化重构</h1>
@@ -55,6 +64,8 @@
                             class="citi-hero-side-image"
                             src="citi-hero-side-image.png?v=20260731a"
                             alt="Citi hero supporting visual"
+                            fetchpriority="high"
+                            decoding="async"
                         >
                     </figure>
                 </div>
@@ -93,6 +104,8 @@
                                 class="citi-pain-showcase-image"
                                 src="citi-pain-showcase.png?v=20260801a"
                                 alt="Citi pain showcase"
+                                loading="lazy"
+                                decoding="async"
                             >
                         </figure>
                     </div>
@@ -217,6 +230,8 @@
                                 class="citi-strategy-image"
                                 src="citi-strategy-main.png"
                                 alt="Citi strategy main page"
+                                loading="lazy"
+                                decoding="async"
                             >
                         </figure>
                         <div class="citi-strategy-notes citi-strategy-notes-bottom">
@@ -359,6 +374,6 @@
         </article>
     </main>
 
-    <script src="script.js?v=20260809o"></script>
+    <script src="script.js?v=20260809p" defer></script>
 </body>
 </html>

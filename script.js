@@ -1,3 +1,4 @@
+/* v=20260809p */
 const translations = {
     en: {
         nav: {
@@ -1927,4 +1928,17 @@ document.addEventListener("click", (event) => {
     }
 
     toggleLanguage();
+});
+
+window.addEventListener("load", () => {
+    document.querySelectorAll("video[data-delayed-autoplay]").forEach((video) => {
+        try {
+            video.muted = true;
+            video.playsInline = true;
+            const p = video.play();
+            if (p && typeof p.then === "function") {
+                p.catch(() => {});
+            }
+        } catch (e) {}
+    });
 });
