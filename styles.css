@@ -2283,6 +2283,7 @@ body.personal-practice-page .pp-img.pp-img-b5-b{
     object-position: center center;
     background: transparent !important;
     background-color: transparent !important;
+    background-image: none !important;
     border: 0;
     outline: none;
     box-shadow: none;
@@ -2292,10 +2293,21 @@ body.personal-practice-page .pp-img.pp-img-b5-b{
     margin: 0;
 }
 
-.pp-img.pp-hero-video,
-.pp-img.pp-img-b0-main.pp-hero-video{
+video.pp-hero-video[poster],
+.pp-img.pp-hero-video[poster],
+.pp-img.pp-img-b0-main.pp-hero-video[poster]{
     background: transparent !important;
     background-color: transparent !important;
+    background-image: none !important;
+}
+
+video.pp-hero-video::-webkit-media-controls,
+video.pp-hero-video::-webkit-media-controls-enclosure,
+video.pp-hero-video::-webkit-media-controls-panel,
+video.pp-hero-video::-webkit-media-controls-start-playback-button{
+    display: none !important;
+    -webkit-appearance: none;
+    appearance: none;
 }
 
 .pp-hero-video-controls{
