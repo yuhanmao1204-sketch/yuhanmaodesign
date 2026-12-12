@@ -8,9 +8,9 @@ const translations = {
             title: "Mao Yuhan <img class=\"hero-inline-icon\" src=\"image-1.png\" alt=\"\" aria-hidden=\"true\"> UX Designer based in Shanghai <img class=\"hero-inline-icon\" src=\"image-2.png\" alt=\"\" aria-hidden=\"true\"> I use information architecture and data visualization <img class=\"hero-inline-icon\" src=\"image-3.png\" alt=\"\" aria-hidden=\"true\"> to turn complex systems into clear, efficient, <img class=\"hero-inline-icon\" src=\"image-4.png\" alt=\"\" aria-hidden=\"true\"> human-centered product experiences"
         },
         work: {
-            uxTitle: "UX Work",
+            uxTitle: "Professional UX Projects",
             uxDesc: "",
-            personalTitle: "Personal Practice Work",
+            personalTitle: "Independent Product Experiments",
             personalDesc: "",
             aboutTitle: "About Me",
             aboutDesc: "",
@@ -716,9 +716,9 @@ const translations = {
             title: "毛宇涵 <img class=\"hero-inline-icon\" src=\"image-1.png\" alt=\"\" aria-hidden=\"true\"> UX设计师在上海 <img class=\"hero-inline-icon\" src=\"image-2.png\" alt=\"\" aria-hidden=\"true\"> 擅长信息架构与数据可视化设计 <img class=\"hero-inline-icon\" src=\"image-3.png\" alt=\"\" aria-hidden=\"true\"> 通过信息架构和数据可视化 <img class=\"hero-inline-icon\" src=\"image-4.png\" alt=\"\" aria-hidden=\"true\"> 将复杂系统转化为清晰、高效、有温度的产品体验。"
         },
         work: {
-            uxTitle: "UX Work",
+            uxTitle: "Professional UX Projects",
             uxDesc: "",
-            personalTitle: "Personal Practice Work",
+            personalTitle: "Independent Product Experiments",
             personalDesc: "",
             aboutTitle: "About Me",
             aboutDesc: "",
